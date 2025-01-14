@@ -6,18 +6,21 @@ La experiencia visual de nuestra aplicación de citas está diseñada para ser *
 
 ## 📚 **Paleta de Colores**
 
-### 🎨 **Fondo**
-Los colores de fondo están seleccionados para aportar energía, calidez y dinamismo a la aplicación:
-
-- **`#F9B839`**: Amarillo-anaranjado vibrante que irradia entusiasmo y positividad.
-- **`#FB8B37`**: Naranja profundo para áreas de fondo que buscan una estética cálida y sofisticada.
-- **`#FD5F35`**: Rojo-naranja, utilizado para capturar la atención en zonas específicas, manteniendo un diseño moderno y enérgico.
 
 ### ❤️ **Colores Principales**
 Estos colores representan la identidad emocional de la aplicación:
 
 - **`#FE3232`**: Rojo intenso para transmitir pasión y cercanía. Ideal para botones importantes y llamadas a la acción.
 - **`#F7E43B`**: Amarillo brillante que aporta frescura y alegría, resaltando elementos destacados.
+
+### 🎨 **Fondo**
+Los colores de fondo están seleccionados para aportar energía, calidez y dinamismo a la aplicación, que junto los colores principales componen el fondo:
+
+- **`#F9B839`**: Amarillo-anaranjado vibrante que irradia entusiasmo y positividad.
+- **`#FB8B37`**: Naranja profundo para áreas de fondo que buscan una estética cálida y sofisticada.
+- **`#FD5F35`**: Rojo-naranja, utilizado para capturar la atención en zonas específicas, manteniendo un diseño moderno y enérgico.
+
+![Captura desde 2025-01-14 16-28-09](https://github.com/user-attachments/assets/112410f8-0a6d-4347-8129-5556a7e757b9)
 
 ### 🟦 **Botones**
 Los botones utilizan una paleta versátil para transmitir diferentes sensaciones:
@@ -27,11 +30,21 @@ Los botones utilizan una paleta versátil para transmitir diferentes sensaciones
 - **`#1ABC9C`**: Verde fresco, perfecto para confirmar acciones positivas o de renovación.
 - **`#FF5DA2`**: Rosa suave para interacciones amigables, como "Me gusta" o "Favoritos".
 
+![Captura desde 2025-01-14 16-23-34](https://github.com/user-attachments/assets/a158b64d-366a-43a5-b9d9-08f4da0e9ec8)
+
 ### 🖋️ **Texto**
 El texto utiliza colores cuidadosamente seleccionados para garantizar legibilidad en diferentes contextos:
 
 - **`#F5F5F5`**: Blanco roto, ideal para textos en áreas oscuras, ofreciendo contraste sin ser demasiado brillante.
 - **`#FFFFFF`**: Blanco puro para máxima claridad sobre fondos oscuros o colores vibrantes.
+
+### ⚫ **Colores de Texto en Negro**
+Los tonos oscuros aseguran una excelente legibilidad con un diseño elegante:
+
+- **`#212121`**: Negro suave para títulos y textos destacados.
+- **`#2C3E50`**: Gris oscuro para textos secundarios o informativos.
+
+![image](https://github.com/user-attachments/assets/c9277e00-96d4-41e7-b995-dd0298141084)
 
 ---
 
