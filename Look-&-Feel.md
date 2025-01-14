@@ -33,12 +33,6 @@ El texto utiliza colores cuidadosamente seleccionados para garantizar legibilida
 - **`#F5F5F5`**: Blanco roto, ideal para textos en áreas oscuras, ofreciendo contraste sin ser demasiado brillante.
 - **`#FFFFFF`**: Blanco puro para máxima claridad sobre fondos oscuros o colores vibrantes.
 
-### ⚫ **Colores de Texto en Negro**
-Los tonos oscuros aseguran una excelente legibilidad con un diseño elegante:
-
-- **`#212121`**: Negro suave para títulos y textos destacados.
-- **`#2C3E50`**: Gris oscuro para textos secundarios o informativos.
-
 ---
 
 ## 🖌️ **Aplicación de los Colores**
