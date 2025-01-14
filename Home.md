@@ -12,10 +12,10 @@ Aquí tienes la página principal de la Wiki con los nombres de los integrantes 
 
 ## 📄 **Índice de Contenidos**
 
-1. [[🔍 Algoritmo de Ponderación de Perfiles de SwipeIt](https://chatgpt.com/c/67865fb5-9910-8013-8f4f-fffb391fe5de#-algoritmo-de-ponderaci%C3%B3n-de-perfiles-de-swipeit)](#-algoritmo-de-ponderación-de-perfiles-de-swipeit)  
+1. [[🔍 Algoritmo de Ponderación de Perfiles de SwipeIt](https://github.com/Erikpr04/Project_SwipeIt/wiki/Algoritmo-De-Ordenaci%C3%B3n-Pagina-Discover)](#-algoritmo-de-ponderación-de-perfiles-de-swipeit)  
    Descubre cómo funciona nuestro sistema para optimizar la compatibilidad entre usuarios. Aquí detallamos la lógica que define las recomendaciones inteligentes de SwipeIt.
 
-2. [[🎨 Look and Feel](https://chatgpt.com/c/67865fb5-9910-8013-8f4f-fffb391fe5de#-look-and-feel)](#-look-and-feel)  
+2. [[🎨 Look and Feel](https://github.com/Erikpr04/Project_SwipeIt/wiki/Look-&-Feel)](#-look-and-feel)  
    Aprende más sobre la estética de la aplicación, incluyendo la paleta de colores, la experiencia visual y las decisiones de diseño que hacen de SwipeIt una app única.
 
 ---
